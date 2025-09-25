@@ -12,7 +12,7 @@ jobs:
     - cd scripts
     - npm install
     - cd ..
-    - node ./scripts/filesHelper.js -c ./server/ ./build/server/
+    - node ./scripts/filesHelper.js -c ./server/./build/server/
     - node ./scripts/filesHelper.js -c ./photo-store-app/build/ ./build/photo-store-app/
     - npm install -g zcatalyst-cli@beta
     - catalyst deploy
@@ -20,4 +20,4 @@ jobs:
 stages:
   - name: build
     jobs:
-        - deploy
+    - deploy
